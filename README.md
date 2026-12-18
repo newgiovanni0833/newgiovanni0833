@@ -28,6 +28,10 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](#principais-habilidades)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](#principais-habilidades)
 [![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white)](#principais-habilidades)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](#principais-habilidades)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#principais-habilidades)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](#principais-habilidades)
+[![Linux](https://img.shields.io/badge/Linux%20%2B%20nginx-FCC624?style=flat-square&logo=linux&logoColor=black)](#principais-habilidades)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](#principais-habilidades)
 [![LGPD](https://img.shields.io/badge/LGPD-ROPA%20%7C%20Inventário%20de%20Dados-0B7285?style=flat-square)](#principais-habilidades)
 [![Lean Six Sigma](https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-2E7D32?style=flat-square)](#principais-habilidades)
@@ -54,7 +58,7 @@ Antes disso passei por controladoria em logística, pesquisa aplicada para a ind
 
 | | |
 |---|---|
-|  **Formação** | Ciências Econômicas (UFMT) · MBA em Data Science e Analytics (em andamento) · MBA em Gestão da Qualidade e Auditoria · Pós em Logística Empresarial e Gestão de Produção |
+|  **Formação** | Ciências Econômicas (UFMT) · MBA em Data Science e Analytics (UMJ, 2026) · MBA em Gestão da Qualidade e Auditoria · Pós em Logística Empresarial e Gestão de Produção |
 |  **Certificações** | Lean Six Sigma Green Belt · SQL Avançado · AWS Cloud Practitioner · Valuation (ANBIMA) · Finanças Corporativas (FGV) |
 |  **Idiomas** | Português (nativo) · Inglês · Espanhol |
 
@@ -66,7 +70,7 @@ Antes disso passei por controladoria em logística, pesquisa aplicada para a ind
 |---|---|---|---|
 | 2026 | **1º lugar no XXXII Prêmio Brasil de Economia**, categoria Artigo Técnico ou Científico | Conselho Federal de Economia (Cofecon) | "Além do Equilíbrio Fiscal: o orçamento público como motor do desenvolvimento brasileiro", publicado no *Prisma Econômico* (UFMT) · [Cofecon](https://cofecon.org.br/cofecon/?p=28464) · [Corecon-MT](https://www.corecon-mt.org.br/noticia/economista-de-mato-grosso-conquista-1-lugar-no-xxxii-premio-brasil-de-economia_6a9b19961c20c) |
 | 2025 | **Moção de Aplausos** na sessão especial pelos 60 anos da Faculdade de Economia da UFMT | Assembleia Legislativa de Mato Grosso (ALMT) | Homenagem como economista premiado pelo Corecon-MT · [notícia](https://imprensadigital.com.br/brasil/almt-homenageia-faculdade-de-economia-da-ufmt-pelos-60-anos-e-celebra-lancamento-do-livro-concerto-ufmt/) |
-| 2024 | **Menção honrosa no III Prêmio Paul Singer de Boas Práticas Acadêmicas**, categoria Artigo Científico | Conselho Federal de Economia (Cofecon) | "Economia Solidária e Desenvolvimento Socioeconômico: Perspectivas para a economia brasileira" · [Cofecon](https://cofecon.org.br/cofecon/?p=24276) |
+| 2025 | **2º lugar no III Prêmio Paul Singer de Boas Práticas Acadêmicas**, categoria Artigo Científico | Conselho Federal de Economia (Cofecon) | "Economia Solidária e Desenvolvimento Socioeconômico: Perspectivas para a economia brasileira" · [Cofecon](https://cofecon.org.br/cofecon/?p=24276) |
 | 2024 | **1º lugar entre as melhores monografias** dos cursos de Economia de Mato Grosso | Conselho Regional de Economia (Corecon-MT) | "Trabalho e Desenvolvimento Socioeconômico Brasileiro Promovido pelos Governos entre 1998 e 2022" · [Corecon-MT](https://www.corecon-mt.org.br/noticia/corecon-mt-premia-melhores-monografias-dos-cursos-de-economia-de-mt_66fd549492a03) |
 
 ---
@@ -124,7 +128,7 @@ Antes disso passei por controladoria em logística, pesquisa aplicada para a ind
 <td colspan="2" valign="top">
 
 ###  Web Development
-HTML5 · CSS3 · JavaScript · D3.js · Tailwind CSS · design responsivo · publicação em GitHub Pages · protótipos em Figma
+HTML5 · CSS3 · JavaScript · React · Tailwind CSS · Node.js (Express) · PostgreSQL · D3.js · design responsivo · implantação em Linux com nginx, systemd e HTTPS (Let's Encrypt) · GitHub Pages · protótipos em Figma
 
 </td>
 </tr>
@@ -134,10 +138,11 @@ HTML5 · CSS3 · JavaScript · D3.js · Tailwind CSS · design responsivo · pub
 
 ##  Repositórios do portfólio
 
-Cada repositório é executável e documenta o método. Os de engenharia e BI usam dados fictícios; os de econometria usam dados públicos oficiais.
+Cada repositório documenta o método. Os de engenharia e BI usam dados fictícios; os de econometria usam dados públicos oficiais. O do portal de BI é um estudo de caso: o código é institucional e fica privado.
 
 | Repositório | Pilar | O que você encontra |
 |---|---|---|
+|  [**portal-bi-corporativo**](https://github.com/newgiovanni0833/portal-bi-corporativo) | BI · Web · Segurança | Estudo de caso de portal com controle de acesso para 91 painéis Power BI: arquitetura, modelo de segurança, instalador para servidor compartilhado e scripts de verificação do servidor |
 |  [**lgpd-ropa-inventario-dados**](https://github.com/newgiovanni0833/lgpd-ropa-inventario-dados) | Privacidade e Governança | Modelo de ROPA, questionário de 12 blocos, mapa de fluxo de dados, tabela de guarda e descarte e validador automático em Python |
 |  [**repositorio-gap-analysis**](https://github.com/newgiovanni0833/repositorio-gap-analysis) | Repositórios de Dados · Web | Comparação campo a campo entre sistema de origem e repositório, backlog de modelagem e diagrama interativo em D3.js |
 |  [**etl-incremental-sqlserver**](https://github.com/newgiovanni0833/etl-incremental-sqlserver) | Engenharia de Dados | Carga incremental e idempotente com blocos, staging, `MERGE` e checkpoint, testada com 722 mil linhas |
@@ -229,6 +234,18 @@ Cada repositório é executável e documenta o método. Os de engenharia e BI us
 </details>
 
 ###  Análise de Dados e BI
+
+<details open>
+<summary><b> Portal corporativo de BI com controle de acesso — 91 painéis, 4 entidades</b></summary>
+<br/>
+
+| | |
+|---|---|
+|  **Objetivo de negócio** | Reunir num só endereço os painéis Power BI espalhados por vários aplicativos, com menu pelo organograma e um cadastro central de quem pode ver cada painel. |
+|  **Tecnologias e metodologias** | React 18 · Vite · Tailwind CSS · Node.js (Express) · PostgreSQL · nginx + Let's Encrypt · systemd · perfis por gerência e coordenação · links cifrados (AES-256-GCM) entregues por ticket de uso único · auditoria de acessos · instalador idempotente em Bash para servidor Ubuntu compartilhado |
+|  **Impacto e resultados** | **23 gerências e coordenações, 91 painéis e cerca de 460 usuários** carregados a partir do levantamento de acessos do Power BI · implantação validada em servidor de teste em 2 a 5 minutos, sem afetar os outros sistemas do servidor · modo Power BI Embedded pronto para dispensar a licença individual · [estudo de caso](https://github.com/newgiovanni0833/portal-bi-corporativo) |
+
+</details>
 
 <details open>
 <summary><b> Portfólio de 35+ dashboards executivos</b></summary>
